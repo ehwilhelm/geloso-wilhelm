@@ -1,0 +1,274 @@
+"run","method","covariate","mean_treated","mean_matched_controls","std_bias_pct"
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest Neighbor","EFW (t-5)",4.54190288422371,4.32098403341797,18.3186875818354
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest Neighbor","GDP per capita (t-5)",8171.76596905155,6553.66737325297,8.98480205711653
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest Neighbor","Population (t-5)",23.69283766,21.2603453295576,2.10977463610039
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest Neighbor","Human capital (t-5)",2.15565648555756,1.99082678324646,24.6437269563876
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest Neighbor","Employment (t-5)",8.6779102948308,7.29818538283143,2.44936749075034
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest Neighbor","Fertility policy: raise",0.32,0.297,4.95073235880202
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest Neighbor","Fertility policy: maintain",0.14,0.126666666666667,4.07201114141061
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest Neighbor","Fertility policy: lower",0.46,0.530555555555556,-14.1543958407878
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest Neighbor","Abortion grounds (0-7)",4.18,3.55455555555556,25.9738204091118
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest Neighbor","FP support: direct",0.86,0.942222222222222,-23.1844092632543
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest Neighbor","FP support: indirect",0.12,0.0355555555555556,27.3064701855939
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","EFW (t-5)",4.53506768778196,4.59519101579817,-4.9854526143522
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","GDP per capita (t-5)",8046.85188335166,7938.5649243926,0.601284059043462
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","Population (t-5)",23.3515023137255,18.722546627451,4.01483415849398
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","Human capital (t-5)",2.17542047594108,2.10569923999263,10.4240381295639
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","Employment (t-5)",8.54274825518038,6.28251583611264,4.01249536096442
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","Fertility policy: raise",0.313725490196078,0.313725490196078,0
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","Fertility policy: maintain",0.137254901960784,0.137254901960784,0
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","Fertility policy: lower",0.470588235294118,0.470588235294118,0
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","Abortion grounds (0-7)",4.23529411764706,4.2156862745098,0.81428590625579
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","FP support: direct",0.862745098039216,0.862745098039216,0
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","FP support: indirect",0.117647058823529,0.117647058823529,0
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","EFW (t-5)",4.54190288422371,4.39088352480712,12.5225912314475
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","GDP per capita (t-5)",8171.76596905155,6924.08962491957,6.92796162884009
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","Population (t-5)",23.69283766,19.923772159391,3.26902522793971
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","Human capital (t-5)",2.15565648555756,2.02964467470513,18.8400550166987
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","Employment (t-5)",8.6779102948308,6.7014391466909,3.50874593519123
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","Fertility policy: raise",0.32,0.271833333333333,10.3678380557521
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","Fertility policy: maintain",0.14,0.137333333333333,0.814402228282124
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","Fertility policy: lower",0.46,0.547888888888889,-17.6316962363199
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","Abortion grounds (0-7)",4.18,3.62722222222222,22.9560768405279
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","FP support: direct",0.86,0.946555555555555,-24.4062902919933
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","FP support: indirect",0.12,0.0387222222222222,26.2824775536341
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","EFW (t-5)",4.53506768778196,4.61691592939208,-6.78689193660948
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","GDP per capita (t-5)",8046.85188335166,7971.87363132954,0.416331090550718
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","Population (t-5)",23.3515023137255,18.2269146764706,4.44471083515722
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","Human capital (t-5)",2.17542047594108,2.10893718869078,9.93993167000396
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","Employment (t-5)",8.54274825518038,6.23756021005558,4.09230318934589
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","Fertility policy: raise",0.313725490196078,0.313725490196078,0
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","Fertility policy: maintain",0.137254901960784,0.137254901960784,0
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","Fertility policy: lower",0.470588235294118,0.470588235294118,0
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","Abortion grounds (0-7)",4.23529411764706,4.2156862745098,0.81428590625579
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","FP support: direct",0.862745098039216,0.862745098039216,0
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","FP support: indirect",0.117647058823529,0.117647058823529,0
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","EFW (t-5)",4.54190288422371,4.41839089460332,10.2416681157576
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","GDP per capita (t-5)",8171.76596905155,6913.80396082014,6.98507474679182
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","Population (t-5)",23.69283766,21.4909433940576,1.9097699160331
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","Human capital (t-5)",2.15565648555756,2.04361188495821,16.7518141778618
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","Employment (t-5)",8.6779102948308,7.32919871797495,2.39431082385997
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","Fertility policy: raise",0.32,0.249833333333333,15.1033211815627
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","Fertility policy: maintain",0.14,0.139,0.305400835605804
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","Fertility policy: lower",0.46,0.562888888888889,-20.6408985016842
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","Abortion grounds (0-7)",4.18,3.62988888888889,22.8453339572771
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","FP support: direct",0.86,0.939888888888889,-22.5264733247024
+"A: our sustained jumps, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","FP support: indirect",0.12,0.0487222222222222,23.0488166106033
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","EFW (t-5)",4.53506768778196,4.62935896048524,-7.81867350859954
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","GDP per capita (t-5)",8046.85188335166,8267.84691122783,-1.22711717705582
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","Population (t-5)",23.3515023137255,17.7948469281046,4.81945634418575
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","Human capital (t-5)",2.17542047594108,2.1070167044409,10.2270637148641
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","Employment (t-5)",8.54274825518038,6.1712862714346,4.20995651960793
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","Fertility policy: raise",0.313725490196078,0.313725490196078,0
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","Fertility policy: maintain",0.137254901960784,0.137254901960784,0
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","Fertility policy: lower",0.470588235294118,0.470588235294118,0
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","Abortion grounds (0-7)",4.23529411764706,4.18954248366013,1.90000044793018
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","FP support: direct",0.862745098039216,0.862745098039216,0
+"A: our sustained jumps, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","FP support: indirect",0.117647058823529,0.117647058823529,0
+"A: our sustained jumps, UN 2015 policies","Unmatched","EFW (t-5)",4.53506768778196,5.9507895736239,-117.392277005415
+"A: our sustained jumps, UN 2015 policies","Unmatched","GDP per capita (t-5)",8046.85188335166,17111.8437568462,-50.3351018560905
+"A: our sustained jumps, UN 2015 policies","Unmatched","Population (t-5)",23.3515023137255,46.7154148505075,-20.2642324718888
+"A: our sustained jumps, UN 2015 policies","Unmatched","Human capital (t-5)",2.17542047594108,2.15303074174068,3.34749434431094
+"A: our sustained jumps, UN 2015 policies","Unmatched","Employment (t-5)",8.54274825518038,20.2193294650382,-20.7289425376013
+"A: our sustained jumps, UN 2015 policies","Unmatched","Fertility policy: raise",0.313725490196078,0.304411764705882,2.00477226805709
+"A: our sustained jumps, UN 2015 policies","Unmatched","Fertility policy: maintain",0.137254901960784,0.104411764705882,10.0303215615629
+"A: our sustained jumps, UN 2015 policies","Unmatched","Fertility policy: lower",0.470588235294118,0.413235294117647,11.5057733675695
+"A: our sustained jumps, UN 2015 policies","Unmatched","Abortion grounds (0-7)",4.23529411764706,4.33970588235294,-4.3360724508121
+"A: our sustained jumps, UN 2015 policies","Unmatched","FP support: direct",0.862745098039216,0.845588235294118,4.83776425405743
+"A: our sustained jumps, UN 2015 policies","Unmatched","FP support: indirect",0.117647058823529,0.0941176470588235,7.60861398360201
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest Neighbor","EFW (t-5)",4.78538244200795,4.32475975110329,37.223551757733
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest Neighbor","GDP per capita (t-5)",9247.00454853284,7247.94476992418,10.5357172144694
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest Neighbor","Population (t-5)",26.8905121111111,25.0615780809946,1.575622917508
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest Neighbor","Human capital (t-5)",2.08675241205427,1.81508819048787,40.1847481448688
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest Neighbor","Employment (t-5)",9.5251088599364,8.74555422476596,1.37651708421157
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest Neighbor","Fertility policy: raise",0.377777777777778,0.231604938271605,31.1153509142894
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest Neighbor","Fertility policy: maintain",0.133333333333333,0.133950617283951,-0.188333797838769
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest Neighbor","Fertility policy: lower",0.422222222222222,0.604814814814815,-36.7603036801964
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest Neighbor","Abortion grounds (0-7)",4.06666666666667,2.9437037037037,46.818611635874
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest Neighbor","FP support: direct",0.844444444444444,0.907901234567901,-17.5530906453658
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest Neighbor","FP support: indirect",0.111111111111111,0.06,16.6980747412431
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","EFW (t-5)",4.7636791292862,4.78902994923748,-2.04863454881873
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","GDP per capita (t-5)",9190.67195280744,8866.0074154209,1.7110912800476
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","Population (t-5)",27.4290996521739,22.2881170434783,4.42894597803229
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","Human capital (t-5)",2.1053385708643,2.01185188604438,13.8286111536009
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","Employment (t-5)",9.84107848159645,7.4016417456062,4.3074932678833
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","Fertility policy: raise",0.391304347826087,0.391304347826087,0
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","Fertility policy: maintain",0.130434782608696,0.130434782608696,0
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","Fertility policy: lower",0.41304347826087,0.41304347826087,0
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","Abortion grounds (0-7)",4.1304347826087,4.17391304347826,-1.81269719250976
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","FP support: direct",0.847826086956522,0.847826086956522,0
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest Neighbor","FP support: indirect",0.108695652173913,0.108695652173913,0
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","EFW (t-5)",4.78538244200795,4.39455080194032,31.5836411663627
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","GDP per capita (t-5)",9247.00454853284,7265.02631132922,10.4456917476191
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","Population (t-5)",26.8905121111111,22.5856335125961,3.70864408733097
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","Human capital (t-5)",2.08675241205427,1.86989228279502,32.0780912064885
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","Employment (t-5)",9.5251088599364,8.21304442082842,2.31680889899876
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","Fertility policy: raise",0.377777777777778,0.260740740740741,24.9133046171845
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","Fertility policy: maintain",0.133333333333333,0.112222222222222,6.44101588608599
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","Fertility policy: lower",0.422222222222222,0.598148148148148,-35.4181424910615
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","Abortion grounds (0-7)",4.06666666666667,3.27703703703704,32.9212664932993
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","FP support: direct",0.844444444444444,0.915555555555556,-19.6703895169858
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 2 Neighbors","FP support: indirect",0.111111111111111,0.0481481481481481,20.5700920725459
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","EFW (t-5)",4.7636791292862,4.84102959775369,-6.25079750376467
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","GDP per capita (t-5)",9190.67195280744,9378.43408294921,-0.989569560614577
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","Population (t-5)",27.4290996521739,20.3872671086957,6.0665242999777
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","Human capital (t-5)",2.1053385708643,2.03828378604806,9.91878733317306
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","Employment (t-5)",9.84107848159645,6.886252016315,5.21755490486068
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","Fertility policy: raise",0.391304347826087,0.391304347826087,0
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","Fertility policy: maintain",0.130434782608696,0.130434782608696,0
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","Fertility policy: lower",0.41304347826087,0.41304347826087,0
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","Abortion grounds (0-7)",4.1304347826087,4.18478260869565,-2.26587149063721
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","FP support: direct",0.847826086956522,0.847826086956522,0
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 2 Neighbors","FP support: indirect",0.108695652173913,0.108695652173913,0
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","EFW (t-5)",4.78538244200795,4.47099910627569,25.4057487841399
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","GDP per capita (t-5)",9247.00454853284,7701.99829045422,8.14270248638143
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","Population (t-5)",26.8905121111111,22.5604193910798,3.73036600132664
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","Human capital (t-5)",2.08675241205427,1.92228294561608,24.3284303256124
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","Employment (t-5)",9.5251088599364,7.95527203653246,2.77197659964846
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","Fertility policy: raise",0.377777777777778,0.249225589225589,27.3644985697383
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","Fertility policy: maintain",0.133333333333333,0.117575757575758,4.80764822119337
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","Fertility policy: lower",0.422222222222222,0.588080808080808,-33.3913435236304
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","Abortion grounds (0-7)",4.06666666666667,3.43020202020202,26.535506588898
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","FP support: direct",0.844444444444444,0.926868686868687,-22.7997696674153
+"B: Lawson's Table 2 treated list, UN 2015 policies","Propensity Score: Nearest 3 Neighbors","FP support: indirect",0.111111111111111,0.0444444444444444,21.780097488578
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","EFW (t-5)",4.7636791292862,4.90991383687214,-11.817427395753
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","GDP per capita (t-5)",9190.67195280744,9543.76087921634,-1.86089736785852
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","Population (t-5)",27.4290996521739,20.0040897753623,6.39663078710515
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","Human capital (t-5)",2.1053385708643,2.0650867526082,5.95407510664452
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","Employment (t-5)",9.84107848159645,6.94450554089702,5.11469236234606
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","Fertility policy: raise",0.391304347826087,0.391304347826087,0
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","Fertility policy: maintain",0.130434782608696,0.130434782608696,0
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","Fertility policy: lower",0.41304347826087,0.41304347826087,0
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","Abortion grounds (0-7)",4.1304347826087,4.18115942028985,-2.11481339126136
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","FP support: direct",0.847826086956522,0.847826086956522,0
+"B: Lawson's Table 2 treated list, UN 2015 policies","Mahalanobis Distance: Nearest 3 Neighbors","FP support: indirect",0.108695652173913,0.108695652173913,0
+"B: Lawson's Table 2 treated list, UN 2015 policies","Unmatched","EFW (t-5)",4.7636791292862,5.9610588201625,-96.7618959662096
+"B: Lawson's Table 2 treated list, UN 2015 policies","Unmatched","GDP per capita (t-5)",9190.67195280744,17084.4032965643,-41.6026184383039
+"B: Lawson's Table 2 treated list, UN 2015 policies","Unmatched","Population (t-5)",27.4290996521739,46.1903277027335,-16.1627595037818
+"B: Lawson's Table 2 treated list, UN 2015 policies","Unmatched","Human capital (t-5)",2.1053385708643,2.16443344010247,-8.74135144958448
+"B: Lawson's Table 2 treated list, UN 2015 policies","Unmatched","Employment (t-5)",9.84107848159645,20.1513749785666,-18.2056505484868
+"B: Lawson's Table 2 treated list, UN 2015 policies","Unmatched","Fertility policy: raise",0.391304347826087,0.271111111111111,25.5851548792879
+"B: Lawson's Table 2 treated list, UN 2015 policies","Unmatched","Fertility policy: maintain",0.130434782608696,0.111111111111111,5.89566671495286
+"B: Lawson's Table 2 treated list, UN 2015 policies","Unmatched","Fertility policy: lower",0.41304347826087,0.431111111111111,-3.63745133867011
+"B: Lawson's Table 2 treated list, UN 2015 policies","Unmatched","Abortion grounds (0-7)",4.1304347826087,4.37777777777778,-10.3122329173888
+"B: Lawson's Table 2 treated list, UN 2015 policies","Unmatched","FP support: direct",0.847826086956522,0.847407407407407,0.115812981757618
+"B: Lawson's Table 2 treated list, UN 2015 policies","Unmatched","FP support: indirect",0.108695652173913,0.0977777777777778,3.56688553073814
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest Neighbor","EFW (t-5)",4.72757527380781,4.75192964983572,-1.97732762267901
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest Neighbor","GDP per capita (t-5)",8315.33880780353,6619.79059929414,15.3659758214822
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest Neighbor","Population (t-5)",26.0106090434783,26.2903150434783,-0.193997033033351
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest Neighbor","Human capital (t-5)",2.19905739245207,2.38212860408037,-25.7727094279213
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest Neighbor","Employment (t-5)",9.92472345220006,9.8163371834418,0.152504525714353
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest Neighbor","Fertility policy 2019: raise",0.304347826086957,0.478260869565217,-40.9590562712774
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest Neighbor","Fertility policy 2019: maintain",0.0869565217391304,0.0434782608695652,14.7567199173722
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest Neighbor","Fertility policy 2019: lower",0.260869565217391,0.347826086956522,-18.4056490580068
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest Neighbor","Abortion grounds 2019 (0-9)",4.52173913043478,5.80434782608696,-44.1363283776609
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest Neighbor","FP support 2019: direct",0.826086956521739,0.804347826086957,5.36854662358244
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest Neighbor","FP support 2019: indirect",0.130434782608696,0.195652173913043,-17.4438261467414
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest Neighbor","EFW (t-5)",4.72757527380781,5.0006999539086,-22.1749460458211
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest Neighbor","GDP per capita (t-5)",8315.33880780353,8312.20813133494,0.0283718850810718
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest Neighbor","Population (t-5)",26.0106090434783,18.5586149913179,5.16851528498243
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest Neighbor","Human capital (t-5)",2.19905739245207,2.13079346781192,9.61017452450412
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest Neighbor","Employment (t-5)",9.92472345220006,6.33965439122657,5.04435906006144
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest Neighbor","Fertility policy 2019: raise",0.304347826086957,0.260869565217391,10.2397640678194
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest Neighbor","Fertility policy 2019: maintain",0.0869565217391304,0.0869565217391304,0
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest Neighbor","Fertility policy 2019: lower",0.260869565217391,0.260869565217391,0
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest Neighbor","Abortion grounds 2019 (0-9)",4.52173913043478,4.82608695652174,-10.4730270726653
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest Neighbor","FP support 2019: direct",0.826086956521739,0.826086956521739,0
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest Neighbor","FP support 2019: indirect",0.130434782608696,0.130434782608696,0
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 2 Neighbors","EFW (t-5)",4.72757527380781,4.61104978836462,9.46068422565198
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 2 Neighbors","GDP per capita (t-5)",8315.33880780353,6739.19629365065,14.2838567739545
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 2 Neighbors","Population (t-5)",26.0106090434783,20.4994490289855,3.82240170530359
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 2 Neighbors","Human capital (t-5)",2.19905739245207,2.16833614007286,4.32492855533639
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 2 Neighbors","Employment (t-5)",9.92472345220006,7.23129590233599,3.78977794644954
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 2 Neighbors","Fertility policy 2019: raise",0.304347826086957,0.347826086956522,-10.2397640678193
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 2 Neighbors","Fertility policy 2019: maintain",0.0869565217391304,0.0652173913043478,7.37835995868609
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 2 Neighbors","Fertility policy 2019: lower",0.260869565217391,0.340579710144928,-16.8718449698396
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 2 Neighbors","Abortion grounds 2019 (0-9)",4.52173913043478,4.77536231884058,-8.72752256055441
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 2 Neighbors","FP support 2019: direct",0.826086956521739,0.855072463768116,-7.1580621647766
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 2 Neighbors","FP support 2019: indirect",0.130434782608696,0.144927536231884,-3.87640581038698
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 2 Neighbors","EFW (t-5)",4.72757527380781,4.97667059123656,-20.2240062018964
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 2 Neighbors","GDP per capita (t-5)",8315.33880780353,8366.33977185863,-0.462198347773323
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 2 Neighbors","Population (t-5)",26.0106090434783,17.0274851161985,6.23046838202681
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 2 Neighbors","Human capital (t-5)",2.19905739245207,2.113023729428,12.1117928833136
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 2 Neighbors","Employment (t-5)",9.92472345220006,5.86283493592687,5.71526623045259
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 2 Neighbors","Fertility policy 2019: raise",0.304347826086957,0.282608695652174,5.11988203390968
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 2 Neighbors","Fertility policy 2019: maintain",0.0869565217391304,0.0869565217391304,0
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 2 Neighbors","Fertility policy 2019: lower",0.260869565217391,0.260869565217391,0
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 2 Neighbors","Abortion grounds 2019 (0-9)",4.52173913043478,4.8695652173913,-11.9691737973318
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 2 Neighbors","FP support 2019: direct",0.826086956521739,0.826086956521739,0
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 2 Neighbors","FP support 2019: indirect",0.130434782608696,0.130434782608696,0
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 3 Neighbors","EFW (t-5)",4.72757527380781,4.50957503004947,17.6994024909541
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 3 Neighbors","GDP per capita (t-5)",8315.33880780353,6462.98156836052,16.787064154933
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 3 Neighbors","Population (t-5)",26.0106090434783,20.1746947065217,4.04764311958404
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 3 Neighbors","Human capital (t-5)",2.19905739245207,2.06374679138695,19.0489852159252
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 3 Neighbors","Employment (t-5)",9.92472345220006,6.9704180556363,4.15684522107872
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 3 Neighbors","Fertility policy 2019: raise",0.304347826086957,0.271739130434783,7.67982305086452
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 3 Neighbors","Fertility policy 2019: maintain",0.0869565217391304,0.101449275362319,-4.91890663912406
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 3 Neighbors","Fertility policy 2019: lower",0.260869565217391,0.340579710144928,-16.8718449698396
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 3 Neighbors","Abortion grounds 2019 (0-9)",4.52173913043478,4.40942028985507,3.86504570538838
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 3 Neighbors","FP support 2019: direct",0.826086956521739,0.873188405797101,-11.631851017762
+"C: our sustained jumps, UN 2019 policies (robustness)","Propensity Score: Nearest 3 Neighbors","FP support 2019: indirect",0.130434782608696,0.126811594202899,0.969101452596748
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 3 Neighbors","EFW (t-5)",4.72757527380781,4.94435505384272,-17.6003132500703
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 3 Neighbors","GDP per capita (t-5)",8315.33880780353,8233.34241267636,0.74309572482185
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 3 Neighbors","Population (t-5)",26.0106090434783,18.2135677586251,5.40783135041821
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 3 Neighbors","Human capital (t-5)",2.19905739245207,2.11539459228516,11.7780235322101
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 3 Neighbors","Employment (t-5)",9.92472345220006,6.36074347362138,5.01468573939805
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 3 Neighbors","Fertility policy 2019: raise",0.304347826086957,0.289855072463768,3.41325468927313
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 3 Neighbors","Fertility policy 2019: maintain",0.0869565217391304,0.0869565217391304,0
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 3 Neighbors","Fertility policy 2019: lower",0.260869565217391,0.260869565217391,0
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 3 Neighbors","Abortion grounds 2019 (0-9)",4.52173913043478,4.89855072463768,-12.9666049471094
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 3 Neighbors","FP support 2019: direct",0.826086956521739,0.826086956521739,0
+"C: our sustained jumps, UN 2019 policies (robustness)","Mahalanobis Distance: Nearest 3 Neighbors","FP support 2019: indirect",0.130434782608696,0.130434782608696,0
+"C: our sustained jumps, UN 2019 policies (robustness)","Unmatched","EFW (t-5)",4.72757527380781,5.77483490929875,-85.0268306196574
+"C: our sustained jumps, UN 2019 policies (robustness)","Unmatched","GDP per capita (t-5)",8315.33880780353,11471.1854299689,-28.5999906396824
+"C: our sustained jumps, UN 2019 policies (robustness)","Unmatched","Population (t-5)",26.0106090434783,61.1464939665322,-24.3693643614144
+"C: our sustained jumps, UN 2019 policies (robustness)","Unmatched","Human capital (t-5)",2.19905739245207,2.03494528549559,23.103652445264
+"C: our sustained jumps, UN 2019 policies (robustness)","Unmatched","Employment (t-5)",9.92472345220006,26.6588682375812,-23.5457207169101
+"C: our sustained jumps, UN 2019 policies (robustness)","Unmatched","Fertility policy 2019: raise",0.304347826086957,0.166666666666667,32.4259195480946
+"C: our sustained jumps, UN 2019 policies (robustness)","Unmatched","Fertility policy 2019: maintain",0.0869565217391304,0.100490196078431,-4.59339075859379
+"C: our sustained jumps, UN 2019 policies (robustness)","Unmatched","Fertility policy 2019: lower",0.260869565217391,0.424019607843137,-34.5331479262358
+"C: our sustained jumps, UN 2019 policies (robustness)","Unmatched","Abortion grounds 2019 (0-9)",4.52173913043478,4.83578431372549,-10.8067264646865
+"C: our sustained jumps, UN 2019 policies (robustness)","Unmatched","FP support 2019: direct",0.826086956521739,0.769607843137255,13.9476946593073
+"C: our sustained jumps, UN 2019 policies (robustness)","Unmatched","FP support 2019: indirect",0.130434782608696,0.200980392156863,-18.8689753417366
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest Neighbor","EFW (t-5)",4.54190288422371,4.37262201204523,13.8504550421316
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest Neighbor","GDP per capita (t-5)",8171.76596905155,7916.4769332134,1.43002419507017
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest Neighbor","Human capital (t-5)",2.15565648555756,2.04838950184981,16.0582711523359
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest Neighbor","EFW (t-5)",4.53506768778196,4.57148565863945,-2.97969558873486
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest Neighbor","GDP per capita (t-5)",8046.85188335166,7782.0665186742,1.48321872400863
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest Neighbor","Human capital (t-5)",2.17542047594108,2.17512529737809,0.044189341761642
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest 2 Neighbors","EFW (t-5)",4.54190288422371,4.52691432394234,1.22635462383854
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest 2 Neighbors","GDP per capita (t-5)",8171.76596905155,7673.22562385108,2.79261799675287
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest 2 Neighbors","Human capital (t-5)",2.15565648555756,2.13653881577651,2.86198711414629
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest 2 Neighbors","EFW (t-5)",4.53506768778196,4.53585014329792,-0.0640200207316324
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest 2 Neighbors","GDP per capita (t-5)",8046.85188335166,7505.69730660096,3.03132539744905
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest 2 Neighbors","Human capital (t-5)",2.17542047594108,2.15607622324252,2.89590742962581
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest 3 Neighbors","EFW (t-5)",4.54190288422371,4.5814885693578,-3.23887598879822
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest 3 Neighbors","GDP per capita (t-5)",8171.76596905155,7638.01033915895,2.98987953985319
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest 3 Neighbors","Human capital (t-5)",2.15565648555756,2.16764735408624,-1.79507814548259
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest 3 Neighbors","EFW (t-5)",4.53506768778196,4.54120241393508,-0.501939455333182
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest 3 Neighbors","GDP per capita (t-5)",8046.85188335166,7428.5552954637,3.46344322037267
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest 3 Neighbors","Human capital (t-5)",2.17542047594108,2.14920296856001,3.92485952257763
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Unmatched","EFW (t-5)",4.53506768778196,5.96890372147834,-117.315567121852
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Unmatched","GDP per capita (t-5)",8046.85188335166,17138.6922021549,-50.9287505862411
+"D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc)","Unmatched","Human capital (t-5)",2.17542047594108,2.14821729687166,4.07241828382629
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest Neighbor","EFW (t-5)",4.78538244200795,4.87674518986592,-7.29138164697526
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest Neighbor","GDP per capita (t-5)",9247.00454853284,10248.1406170858,-5.31772916548449
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest Neighbor","Human capital (t-5)",2.08675241205427,2.1605765975657,-10.9357002606533
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest Neighbor","EFW (t-5)",4.7636791292862,4.79302622106619,-2.34210169257742
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest Neighbor","GDP per capita (t-5)",9190.67195280744,8966.15110697596,1.19258619046967
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest Neighbor","Human capital (t-5)",2.1053385708643,2.08419312860655,3.13230978178555
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest 2 Neighbors","EFW (t-5)",4.78538244200795,4.84093467387884,-4.43345382454617
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest 2 Neighbors","GDP per capita (t-5)",9247.00454853284,10092.9138598795,-4.49321201942606
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest 2 Neighbors","Human capital (t-5)",2.08675241205427,2.13167454638178,-6.65439100575575
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest 2 Neighbors","EFW (t-5)",4.7636791292862,4.80722729367954,-3.47544589082018
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest 2 Neighbors","GDP per capita (t-5)",9190.67195280744,8985.722276846,1.08863011088202
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest 2 Neighbors","Human capital (t-5)",2.1053385708643,2.09320915134057,1.79675123170542
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest 3 Neighbors","EFW (t-5)",4.78538244200795,4.83496269126672,-3.95684814624768
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest 3 Neighbors","GDP per capita (t-5)",9247.00454853284,9963.18663603601,-3.80414060999519
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Propensity Score: Nearest 3 Neighbors","Human capital (t-5)",2.08675241205427,2.12439129117935,-5.57551021264095
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest 3 Neighbors","EFW (t-5)",4.7636791292862,4.82032041181118,-4.52036762845335
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest 3 Neighbors","GDP per capita (t-5)",9190.67195280744,9234.19001616741,-0.231154667206427
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Mahalanobis Distance: Nearest 3 Neighbors","Human capital (t-5)",2.1053385708643,2.09567744403646,1.43111890009476
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Unmatched","EFW (t-5)",4.7636791292862,5.97896434060847,-96.9881980722668
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Unmatched","GDP per capita (t-5)",9190.67195280744,17112.3482645278,-42.0775262080526
+"E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc)","Unmatched","Human capital (t-5)",2.1053385708643,2.15920978135571,-7.98003264826262

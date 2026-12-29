@@ -1,0 +1,53 @@
+Replicate Lawson Table 8, IMR (5 yrs). Settings: EFW index = panel; jump >= 1; sustained if the next 5-year change >= -0.2; windows 1975-1980 to 2010-2015; covariates at t-5; PS link logit
+Windows in range: 1054; jumps (>= 1): 70; sustained: 63; first sustained jump per country: 52
+Our first sustained jumps that are also in Lawson's Table 2 (same window): 24 of 52; Lawson's 47 Table 2 rows with a change >= 1 in our data: 30; no EFW change in our data: 0
+
+== Run A: our sustained jumps, UN 2015 policies: treated 51, control windows 680 (128 countries); treated dropped for missing data: Bosnia and Herzegovina
+   Balance before matching: chi2(11) = 95.9, p = 1.18e-15
+   Propensity Score: Nearest Neighbor           -8.172    ( 7.007)  chi2    5.6 [0.897]  treated 50
+   Propensity Score: Nearest 2 Neighbors        -6.518    ( 5.631)  chi2    4.5 [0.954]  treated 50
+   Propensity Score: Nearest 3 Neighbors        -6.702    ( 5.370)  chi2    3.3 [0.987]  treated 50
+   Mahalanobis Distance: Nearest Neighbor       -2.716    ( 2.407)  chi2    3.3 [0.986]  treated 51
+   Mahalanobis Distance: Nearest 2 Neighbors    -4.455    ( 2.589)  chi2    2.9 [0.992]  treated 51
+   Mahalanobis Distance: Nearest 3 Neighbors    -4.061    ( 2.279)  chi2    3.1 [0.989]  treated 51
+
+== Run B: Lawson's Table 2 treated list, UN 2015 policies: treated 46, control windows 675 (134 countries); treated dropped for missing data: none
+   Balance before matching: chi2(11) = 62.9, p = 2.65e-09
+   Propensity Score: Nearest Neighbor          -16.821*   ( 6.983)  chi2    9.1 [0.615]  treated 45
+   Propensity Score: Nearest 2 Neighbors       -16.047*   ( 6.504)  chi2    6.9 [0.809]  treated 45
+   Propensity Score: Nearest 3 Neighbors       -13.452*   ( 5.846)  chi2    4.8 [0.939]  treated 45
+   Mahalanobis Distance: Nearest Neighbor       -9.194*** ( 2.210)  chi2    2.6 [0.995]  treated 46
+   Mahalanobis Distance: Nearest 2 Neighbors    -9.402*** ( 2.142)  chi2    2.5 [0.996]  treated 46
+   Mahalanobis Distance: Nearest 3 Neighbors    -8.267*** ( 2.038)  chi2    2.3 [0.997]  treated 46
+
+== Run C: our sustained jumps, UN 2019 policies (robustness): treated 23, control windows 408 (74 countries); treated dropped for missing data: Argentina, Bulgaria, Bahrain, Bosnia and Herzegovina, Bolivia, Brazil, Chile, Costa Rica, Dominican Republic, Algeria, Estonia, Ghana, Croatia, Hungary, Indonesia, Iceland, Israel, Jordan, Lesotho, Madagascar, Nicaragua, Poland, Paraguay, Romania, Rwanda, Tajikistan, Turkey, Uganda, Zimbabwe
+   Balance before matching: chi2(11) = 49.5, p = 7.68e-07
+   Propensity Score: Nearest Neighbor            2.536    (10.026)  chi2   10.3 [0.507]  treated 23
+   Propensity Score: Nearest 2 Neighbors         1.097    ( 9.053)  chi2    3.1 [0.990]  treated 23
+   Propensity Score: Nearest 3 Neighbors        -4.428    ( 8.763)  chi2    2.5 [0.996]  treated 23
+   Mahalanobis Distance: Nearest Neighbor       -2.160    ( 2.913)  chi2    6.7 [0.821]  treated 23
+   Mahalanobis Distance: Nearest 2 Neighbors    -4.479    ( 3.547)  chi2    6.0 [0.876]  treated 23
+   Mahalanobis Distance: Nearest 3 Neighbors    -4.096    ( 2.892)  chi2    4.7 [0.947]  treated 23
+
+== Run D: our sustained jumps, p. 7 covariates only (EFW, GDP pc, hc): treated 51, control windows 703 (130 countries); treated dropped for missing data: Bosnia and Herzegovina
+   Balance before matching: chi2(3) = 92.7, p = 5.64e-20
+   Propensity Score: Nearest Neighbor           -4.668    ( 5.797)  chi2    1.1 [0.784]  treated 50
+   Propensity Score: Nearest 2 Neighbors        -1.230    ( 5.588)  chi2    0.2 [0.984]  treated 50
+   Propensity Score: Nearest 3 Neighbors        -0.150    ( 5.328)  chi2    0.4 [0.941]  treated 50
+   Mahalanobis Distance: Nearest Neighbor        1.598    ( 3.162)  chi2    0.2 [0.984]  treated 51
+   Mahalanobis Distance: Nearest 2 Neighbors     1.944    ( 2.960)  chi2    0.2 [0.972]  treated 51
+   Mahalanobis Distance: Nearest 3 Neighbors     0.083    ( 2.673)  chi2    0.3 [0.953]  treated 51
+
+== Run E: Lawson's Table 2 list, p. 7 covariates only (EFW, GDP pc, hc): treated 46, control windows 698 (137 countries); treated dropped for missing data: none
+   Balance before matching: chi2(3) = 54.4, p = 9.01e-12
+   Propensity Score: Nearest Neighbor           -3.534    ( 6.136)  chi2    0.3 [0.957]  treated 45
+   Propensity Score: Nearest 2 Neighbors        -4.991    ( 5.666)  chi2    0.2 [0.984]  treated 45
+   Propensity Score: Nearest 3 Neighbors        -4.604    ( 5.686)  chi2    0.1 [0.990]  treated 45
+   Mahalanobis Distance: Nearest Neighbor       -0.032    ( 2.979)  chi2    0.1 [0.992]  treated 46
+   Mahalanobis Distance: Nearest 2 Neighbors    -0.111    ( 3.099)  chi2    0.1 [0.990]  treated 46
+   Mahalanobis Distance: Nearest 3 Neighbors    -3.057    ( 2.929)  chi2    0.1 [0.988]  treated 46
+Run A: raw treated-control gap in IMR at t+5 (no matching) = 1.99
+Run B: raw treated-control gap in IMR at t+5 (no matching) = -0.42
+Run C: raw treated-control gap in IMR at t+5 (no matching) = -5.24
+Run D: raw treated-control gap in IMR at t+5 (no matching) = 1.83
+Run E: raw treated-control gap in IMR at t+5 (no matching) = -0.56
