@@ -1,0 +1,48 @@
+== A  Structure
+Version20: 1644 rows x 142 columns; Version19_updated: 1644 x 137
+Duplicate iso3-year keys: 0
+Countries: 165; years: 1970 1975 1980 1985 1990 1995 2000 2005 2010 2015 2020 2024
+Columns added: emp, fertpolicy, abortion_grounds, abortion_grounds_unknown, fpsupport
+Columns dropped: none
+Same rows in the same order: TRUE; Version19_updated columns with any text change: 0
+
+== B  emp against PWT 11.0
+PWT csv: pwt110-Data,pwt110-Info,pwt110-Legend/pwt110 (2)-Data.csv; last year 2023; emp values that are not whole numbers: 0
+emp present: 1602 of 1644; missing: 42 (PWT also missing in 42 of them)
+emp present but PWT missing: 0
+round(emp) equals PWT emp: 1602 of 1602
+pop equals PWT exactly: 1619 of 1619; rgdpe: 1619 of 1619 (2024 rows compared with PWT 2023)
+emp values stored exactly as single precision (as in PWT's own files): 1602 of 1602
+emp <= pop in every row: TRUE; emp/pop ranges from 0.142 to 0.799
+Missing emp rows by country: Benin 2; Burundi 2; Central African Republic 2; El Salvador 1; Fiji 2; Guyana 2; Libya 5; Nepal 2; Nicaragua 2; Papua New Guinea 12; Russia 3; Sierra Leone 1; Timor-Leste 5; Togo 1
+
+== C  UN World Population Policies 2019
+Workbook: Datawork~Nishant/desa_pd_2019_fertility_family_planning_reproductive_health_country_data.xlsx
+Countries in the workbook: 197; answered the 2019 Inquiry (Q2.1 not an em dash): 107
+Panel countries not in the workbook: Hong Kong, Taiwan
+Countries whose UN value changes across years (should be 0): fertpolicy 0; abortion_grounds 0; abortion_grounds_unknown 0; fpsupport 0
+fertpolicy: Version20 equals the value rebuilt from the workbook in 165 of 165 countries
+abortion_grounds: Version20 equals the value rebuilt from the workbook in 165 of 165 countries
+abortion_grounds_unknown: Version20 equals the value rebuilt from the workbook in 165 of 165 countries
+fpsupport: Version20 equals the value rebuilt from the workbook in 165 of 165 countries
+Coding Nishant used for fpsupport (reproduced above): Direct = Q2.25.a Yes; Indirect = Q2.25.a No and Q2.25.b or Q2.25.c Yes; No support = all three No; '..' in Q2.25.a = missing.
+Countries coded Indirect only because the government PERMITS non-governmental provision without financial support (Q2.25.c): Georgia, Iraq, Japan, Kazakhstan, Latvia, Libya, Malta, Netherlands
+abortion_grounds counts 'Yes' only: '..' and 'Varies by Jurisdiction' count as not permitted. Countries with some '..': 35; with 'Varies by Jurisdiction': Bangladesh, Montenegro, Syria, United Kingdom, Zambia
+Panel countries: answered 2019 Inquiry = 96; in workbook, did not answer = 67; not in workbook = 2
+Panel countries with all three Lawson variables (fertpolicy, abortion_grounds, fpsupport): 89
+
+== E  UN World Population Policies 2015 database (comparison)
+Countries in the 2015 database: 197; fertility policy categories: Lower 83; Maintain 30; No intervention 17; No official policy 12; Raise 55
+Panel countries with all three variables in the 2015 database: 163 of 165
+Where both vintages have data (96 countries): same fertility policy in 56, same family planning support in 69
+
+== D  Coverage of liberalizers
+Raw liberalization episodes (EFW Panel Dataset change > 1 over t-5..t, end year <= 2020, before any adjacency or first-episode rule): 71 in 57 countries
+  with all three UN 2019 variables: 33; with all three UN 2015 variables: 71; with emp and hc at t-5: 68
+Lawson Table 2 countries found in the panel: 46 of 46
+  with all three UN 2019 variables: 21; with all three UN 2015 variables: 46
+  without UN 2019 data: Bolivia, Brazil, Bulgaria, Chile, Costa Rica, Croatia, Dominican Republic, Estonia, France, Ghana, Hungary, Indonesia, Ireland, Israel, Jamaica, Jordan, Kuwait, Madagascar, Nicaragua, Poland, Portugal, Romania, Rwanda, Turkey, Uganda
+Fertility-policy shares, panel country-years 1980-2015 with data (percent):
+  2019 workbook: Lower 37.6; Maintain at Current Levels 8.4; No Official Policy 32.7; Raise 21.2
+  2015 database: Lower 43.2; Maintain 11.9; No intervention 7.1; No official policy 8.4; Raise 29.4
+  Lawson Table 1: raise 22.9; maintain 13.1; lower 40.6; no intervention 22.5
